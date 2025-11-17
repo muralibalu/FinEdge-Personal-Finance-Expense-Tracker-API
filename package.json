@@ -1,0 +1,25 @@
+{
+  "name": "finedge-personal-finance-expense-tracker-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muralibalu/FinEdge-Personal-Finance-Expense-Tracker-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/muralibalu/FinEdge-Personal-Finance-Expense-Tracker-API/issues"
+  },
+  "homepage": "https://github.com/muralibalu/FinEdge-Personal-Finance-Expense-Tracker-API#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11"
+  }
+}

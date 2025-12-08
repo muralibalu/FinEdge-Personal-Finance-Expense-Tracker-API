@@ -1,17 +1,24 @@
 {
   "name": "finedge-personal-finance-expense-tracker-api",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A personal finance and expense tracker API built using Node.js, Express, file persistence, caching, and modular architecture.",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon src/app.js"
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/muralibalu/FinEdge-Personal-Finance-Expense-Tracker-API.git"
   },
-  "keywords": [],
+  "keywords": [
+    "finance",
+    "expense-tracker",
+    "nodejs",
+    "express",
+    "api",
+    "personal-finance"
+  ],
   "author": "",
   "license": "ISC",
   "bugs": {
@@ -19,7 +26,10 @@
   },
   "homepage": "https://github.com/muralibalu/FinEdge-Personal-Finance-Expense-Tracker-API#readme",
   "dependencies": {
-    "express": "^5.1.0",
+    "express": "^4.18.2",
+    "nanoid": "^4.0.0"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.11"
   }
 }
